@@ -147,11 +147,11 @@ python src/main.py mahjong -i test.jpg --no-show
 
 ​	**效果展示**
 
-![Snipaste_2026-02-23_09-08-00](C:\Users\shangmeng\Desktop\Snipaste_2026-02-23_09-08-00.png)
+![Snipaste_2026-02-23_09-08-00](F:\Work\Develop\auto-play\universal-game-vision\pic\Snipaste_2026-02-23_09-08-00.png)
 
-![Snipaste_2026-02-23_10-03-44](C:\Users\shangmeng\Desktop\Snipaste_2026-02-23_10-03-44.png)
+![Snipaste_2026-02-23_10-03-44](F:\Work\Develop\auto-play\universal-game-vision\pic\Snipaste_2026-02-23_10-03-44.png)
 
-![Snipaste_2026-02-23_10-07-36](C:\Users\shangmeng\Desktop\Snipaste_2026-02-23_10-07-36.png)
+![Snipaste_2026-02-23_10-07-36](F:\Work\Develop\auto-play\universal-game-vision\pic\Snipaste_2026-02-23_10-07-36.png)
 
 ### 5. Python API 使用
 
