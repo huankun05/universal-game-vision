@@ -145,6 +145,14 @@ python src/main.py mahjong -i test.jpg --no-show
 - FPS优化，支持12-24帧/秒
 - 性能调节（跳帧设置）
 
+​	**效果展示**
+
+![Snipaste_2026-02-23_09-08-00](C:\Users\shangmeng\Desktop\Snipaste_2026-02-23_09-08-00.png)
+
+![Snipaste_2026-02-23_10-03-44](C:\Users\shangmeng\Desktop\Snipaste_2026-02-23_10-03-44.png)
+
+![Snipaste_2026-02-23_10-07-36](C:\Users\shangmeng\Desktop\Snipaste_2026-02-23_10-07-36.png)
+
 ### 5. Python API 使用
 
 ```python
