@@ -1,0 +1,95 @@
+# 通用游戏视觉识别系统配置文件
+# Universal Game Vision System Configuration
+
+# 模型配置
+models:
+  poker:
+    name: "扑克牌检测"
+    model_file: "playingCards.pt"
+    model_type: "YOLOv8"
+    input_size: [640, 640]
+    confidence: 0.5
+    classes: 52  # 52张标准扑克牌
+    description: "识别52张标准扑克牌并判断牌型"
+
+  mahjong:
+    name: "麻将牌检测"
+    model_file: "yolo11s_best.pt"
+    model_type: "YOLOv11"
+    input_size: [640, 640]
+    confidence: 0.5
+    classes: 38  # 38种麻将牌（含红五）
+    description: "识别麻将牌面（万、筒、条、字牌）"
+    tile_types:
+      - "万子 (1m-9m, 0m)"
+      - "筒子 (1p-9p, 0p)"
+      - "条子 (1s-9s, 0s)"
+      - "字牌 (东南西北中发白)"
+
+  chess:
+    name: "国际象棋检测"
+    model_file: "chess-model-yolov8m.pt"
+    model_type: "YOLOv8"
+    input_size: [640, 640]
+    confidence: 0.5
+    classes: 12  # 6种棋子 x 2种颜色
+    description: "识别国际象棋棋盘和棋子，输出FEN格式"
+    output_format: "FEN"
+
+# 图像处理配置
+image_processing:
+  # 透视变换
+  perspective_transform:
+    enabled: true
+    auto_detect: true
+    target_size: [800, 800]
+
+  # 图像增强
+  enhancement:
+    contrast_alpha: 1.5
+    brightness_beta: 0
+    apply_clahe: true
+    denoise: false
+
+  # 预处理
+  preprocessing:
+    resize_width: 640
+    resize_height: 640
+    normalize: true
+
+# 视频流配置
+video:
+  default_source: 0  # 默认摄像头
+  fps: 30
+  buffer_size: 1
+  display_window: true
+
+# 输出配置
+output:
+  # 可视化
+  visualization:
+    draw_boxes: true
+    draw_labels: true
+    box_color: [0, 255, 0]  # BGR格式
+    box_thickness: 2
+    label_font_scale: 0.5
+    label_thickness: 2
+
+  # 导出格式
+  export:
+    save_images: true
+    save_json: true
+    save_log: false
+
+# 性能配置
+performance:
+  device: "auto"  # auto, cpu, cuda, mps
+  batch_size: 1
+  workers: 4
+  half_precision: false  # FP16加速（需要GPU支持）
+
+# 调试配置
+debug:
+  verbose: false
+  save_intermediate: false
+  show_fps: true
